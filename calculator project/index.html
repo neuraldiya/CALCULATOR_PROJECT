@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h1 style="background-color: rgb(32, 6, 92); color: red;">Digital Calculator</h1>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js"></script>
+</head>
+<body>
+    <div>
+        <div>
+            <label style="background-color: rgb(198, 31, 31);color: rgb(228, 219, 219); font-weight: bold;margin-left: 30px;">First Number</label>
+            <input id="input1"/>
+            <label style="background-color: rgb(198, 31, 31);color: rgb(228, 219, 219); font-weight: bold;"> Second Number</label>
+            <input id="input2" />
+            <div>
+                <button onclick="add()" style="background-color: rgb(70, 101, 141);color: rgb(199, 229, 229);">Add</button>
+
+                <button onclick="subs()" style="background-color: rgb(195, 124, 73);color: rgb(4, 4, 4);">Substract</button>
+
+                <button onclick="multiply()" style="background-color: darkmagenta; color: rgb(0, 0, 0);">Multiple</button>
+
+                <button onclick="divide()" style="background-color: chartreuse;color: rgb(29, 31, 26);">Divide</button>
+
+                <p id="answer" style="color: crimson;"></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+
